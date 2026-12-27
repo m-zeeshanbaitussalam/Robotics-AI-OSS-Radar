@@ -1,0 +1,43 @@
+{
+  "title": "Robotics, Drones, Hardware & Edge-AI OSS Radar",
+  "owner": "Muhammad Zeeshan",
+  "per_category_limit": 20,
+  "categories": [
+    {
+      "id": "drones-uav",
+      "name": "Drones, UAV & Flight Stacks",
+      "queries": ["topic:drone", "topic:ardupilot", "topic:px4"],
+      "description": "Open-source autopilots, MAVLink tooling, flight controllers, and swarm frameworks."
+    },
+    {
+      "id": "ros2-robotics",
+      "name": "ROS 2 & Autonomous Robotics",
+      "queries": ["topic:ros2", "topic:slam", "topic:robotics"],
+      "description": "ROS 2 packages, kinematics/control stacks, SLAM, and physics simulators."
+    },
+    {
+      "id": "foc-embedded",
+      "name": "FOC, BLDC & Real-Time Firmware",
+      "queries": ["topic:freertos", "topic:stm32", "topic:bldc"],
+      "description": "Field-oriented control motor drives, ESC firmware, FreeRTOS, and STM32/ESP32 ecosystems."
+    },
+    {
+      "id": "eda-pcb",
+      "name": "KiCad, PCB & Open Hardware",
+      "queries": ["topic:kicad", "topic:pcb", "topic:open-hardware"],
+      "description": "Open-source schematic/PCB tools, flight-controller layouts, and manufacturing automation."
+    },
+    {
+      "id": "cad-as-code",
+      "name": "CAD-as-Code & CNC",
+      "queries": ["topic:cadquery", "topic:openscad", "topic:grbl"],
+      "description": "Parametric Python/OpenSCAD mechanical design, CAM, and FluidNC/GRBL CNC software."
+    },
+    {
+      "id": "edge-ai-llm",
+      "name": "Edge-AI, Local LLMs & On-Device Vision",
+      "queries": ["topic:llama-cpp", "topic:onnxruntime", "topic:edge-ai"],
+      "description": "Zero-cloud LLM inference, voice engines, and embedded computer vision runtimes."
+    }
+  ]
+}
