@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-27",
-  "prev_date": null,
+  "date": "2026-12-28",
+  "prev_date": "2026-12-27",
   "categories": {
     "drones-uav": [
       {
         "full_name": "ArduPilot/ardupilot",
         "url": "https://github.com/ArduPilot/ardupilot",
-        "stars": 16677,
-        "forks": 22074,
+        "stars": 16684,
+        "forks": 22078,
         "language": "C++",
         "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
         "pushed_at": "2026-12-27T21:47:01Z",
@@ -20,17 +20,17 @@
           "autopilot"
         ],
         "rank": 1,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 7,
+        "stars_per_day": 7.0
       },
       {
         "full_name": "PX4/PX4-Autopilot",
         "url": "https://github.com/PX4/PX4-Autopilot",
-        "stars": 13348,
-        "forks": 16447,
+        "stars": 13352,
+        "forks": 16450,
         "language": "C++",
         "description": "PX4 Autopilot Software",
-        "pushed_at": "2026-12-27T21:55:50Z",
+        "pushed_at": "2026-12-28T10:23:06Z",
         "topics": [
           "autonomous",
           "autopilot",
@@ -40,13 +40,13 @@
           "dronecode"
         ],
         "rank": 2,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "hybridgroup/gobot",
         "url": "https://github.com/hybridgroup/gobot",
-        "stars": 9515,
+        "stars": 9517,
         "forks": 1057,
         "language": "Go",
         "description": "Golang framework for robotics, drones, and the Internet of Things (IoT)",
@@ -60,13 +60,13 @@
           "drone"
         ],
         "rank": 3,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "OpenDroneMap/ODM",
         "url": "https://github.com/OpenDroneMap/ODM",
-        "stars": 6737,
+        "stars": 6740,
         "forks": 1350,
         "language": "Python",
         "description": "A command line toolkit to generate maps, point clouds, 3D models and DEMs from drone, balloon or kite images. \ud83d\udcf7",
@@ -80,14 +80,14 @@
           "uas"
         ],
         "rank": 4,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 3,
+        "stars_per_day": 3.0
       },
       {
         "full_name": "openMVG/openMVG",
         "url": "https://github.com/openMVG/openMVG",
-        "stars": 6636,
-        "forks": 1722,
+        "stars": 6637,
+        "forks": 1723,
         "language": "C++",
         "description": "open Multiple View Geometry library. Basis for 3D computer vision and Structure from Motion.",
         "pushed_at": "2026-12-14T01:24:10Z",
@@ -100,13 +100,13 @@
           "openmvg"
         ],
         "rank": 5,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "PlotJuggler/PlotJuggler",
         "url": "https://github.com/PlotJuggler/PlotJuggler",
-        "stars": 6421,
+        "stars": 6422,
         "forks": 855,
         "language": "C++",
         "description": "The Time Series Visualization Tool that you deserve.",
@@ -120,14 +120,14 @@
           "plot"
         ],
         "rank": 6,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "ExpressLRS/ExpressLRS",
         "url": "https://github.com/ExpressLRS/ExpressLRS",
-        "stars": 5629,
-        "forks": 1643,
+        "stars": 5635,
+        "forks": 1644,
         "language": "C",
         "description": "High Performance Open Source Radio Control Link",
         "pushed_at": "2026-12-27T18:34:11Z",
@@ -140,17 +140,17 @@
           "lr1121"
         ],
         "rank": 7,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 6,
+        "stars_per_day": 6.0
       },
       {
         "full_name": "mavlink/qgroundcontrol",
         "url": "https://github.com/mavlink/qgroundcontrol",
-        "stars": 5229,
-        "forks": 5251,
+        "stars": 5231,
+        "forks": 5252,
         "language": "C++",
         "description": "Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, Windows)",
-        "pushed_at": "2026-12-27T22:38:06Z",
+        "pushed_at": "2026-12-28T04:37:05Z",
         "topics": [
           "ardupilot",
           "drone",
@@ -160,13 +160,13 @@
           "px4"
         ],
         "rank": 8,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "WebODM/WebODM",
         "url": "https://github.com/WebODM/WebODM",
-        "stars": 4351,
+        "stars": 4353,
         "forks": 1234,
         "language": "Python",
         "description": "User-friendly, commercial-grade software for processing aerial imagery. \u2708\ufe0f Download it for free!",
@@ -179,8 +179,8 @@
           "uav"
         ],
         "rank": 9,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "amov-lab/Prometheus",
@@ -188,7 +188,7 @@
         "stars": 3316,
         "forks": 469,
         "language": "C++",
-        "description": "Open source software for autonomous drones.",
+        "description": "Build autonomous drone applications with PX4 and ROS using examples for flight control, planning and object detection.",
         "pushed_at": "2026-04-03T05:10:39Z",
         "topics": [
           "control",
@@ -198,13 +198,13 @@
           "slam"
         ],
         "rank": 10,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "espressif/esp-drone",
         "url": "https://github.com/espressif/esp-drone",
-        "stars": 2736,
+        "stars": 2740,
         "forks": 604,
         "language": "C",
         "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
@@ -215,13 +215,13 @@
           "quadcopter"
         ],
         "rank": 11,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "okalachev/flix",
         "url": "https://github.com/okalachev/flix",
-        "stars": 2656,
+        "stars": 2661,
         "forks": 377,
         "language": "C++",
         "description": "Making an ESP32-based quadcopter from scratch",
@@ -235,8 +235,8 @@
           "flight-control"
         ],
         "rank": 12,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 5,
+        "stars_per_day": 5.0
       },
       {
         "full_name": "ArduPilot/MissionPlanner",
@@ -245,7 +245,7 @@
         "forks": 2938,
         "language": "C#",
         "description": "Mission Planner Ground Control Station for ArduPilot (c# .net)",
-        "pushed_at": "2026-12-23T20:03:59Z",
+        "pushed_at": "2026-12-28T05:12:10Z",
         "topics": [
           "ardupilot",
           "autonomous",
@@ -255,8 +255,8 @@
           "cube"
         ],
         "rank": 13,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "dronesploit/dronesploit",
@@ -275,8 +275,8 @@
           "fpv-drones"
         ],
         "rank": 14,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "generalized-intelligence/GAAS",
@@ -295,8 +295,8 @@
           "drone"
         ],
         "rank": 15,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "robin-shaun/XTDrone",
@@ -315,8 +315,8 @@
           "uav"
         ],
         "rank": 16,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "arpanghosh8453/open-dronelog",
@@ -335,8 +335,8 @@
           "dji"
         ],
         "rank": 17,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "svpcom/wfb-ng",
@@ -355,8 +355,8 @@
           "rtp"
         ],
         "rank": 18,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "dRoninFlight/dRonin",
@@ -375,8 +375,8 @@
           "hexacopter"
         ],
         "rank": 19,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "nickrehm/dRehmFlight",
@@ -395,16 +395,16 @@
           "drones"
         ],
         "rank": 20,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       }
     ],
     "ros2-robotics": [
       {
         "full_name": "Developer-Y/cs-video-courses",
         "url": "https://github.com/Developer-Y/cs-video-courses",
-        "stars": 85272,
-        "forks": 11670,
+        "stars": 85274,
+        "forks": 11669,
         "language": "\u2014",
         "description": "List of Computer Science courses with video lectures.",
         "pushed_at": "2026-12-25T18:49:11Z",
@@ -417,31 +417,31 @@
           "computer-science"
         ],
         "rank": 1,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "commaai/openpilot",
         "url": "https://github.com/commaai/openpilot",
-        "stars": 66869,
-        "forks": 11737,
+        "stars": 66894,
+        "forks": 11740,
         "language": "Python",
         "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-        "pushed_at": "2026-12-27T23:31:59Z",
+        "pushed_at": "2026-12-28T10:21:03Z",
         "topics": [
           "advanced-driver-assistance-systems",
           "driver-assistance-systems",
           "robotics"
         ],
         "rank": 2,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 25,
+        "stars_per_day": 25.0
       },
       {
         "full_name": "NaiboWang/EasySpider",
         "url": "https://github.com/NaiboWang/EasySpider",
-        "stars": 44875,
-        "forks": 5392,
+        "stars": 44877,
+        "forks": 5391,
         "language": "JavaScript",
         "description": "A visual no-code/code-free web crawler/spider\u6613\u91c7\u96c6\uff1a\u4e00\u4e2a\u53ef\u89c6\u5316\u6d4f\u89c8\u5668\u81ea\u52a8\u5316\u6d4b\u8bd5/\u6570\u636e\u91c7\u96c6/\u7f51\u9875\u722c\u866b\u8f6f\u4ef6\uff0c\u53ef\u4ee5\u65e0\u4ee3\u7801\u56fe\u5f62\u5316\u7684\u8bbe\u8ba1\u548c\u6267\u884c\u722c\u866b\u4efb\u52a1\u3002\u522b\u540d\uff1aServiceWrapper\u9762\u5411Web\u5e94\u7528\u7684\u667a\u80fd\u5316\u670d\u52a1\u5c01\u88c5\u7cfb\u7edf\u3002",
         "pushed_at": "2026-12-21T16:43:57Z",
@@ -454,14 +454,14 @@
           "frontend"
         ],
         "rank": 3,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "AtsushiSakai/PythonRobotics",
         "url": "https://github.com/AtsushiSakai/PythonRobotics",
-        "stars": 31201,
-        "forks": 7486,
+        "stars": 31216,
+        "forks": 7489,
         "language": "Python",
         "description": "Python sample codes and textbook for robotics algorithms.",
         "pushed_at": "2026-12-21T20:02:15Z",
@@ -474,17 +474,17 @@
           "control"
         ],
         "rank": 4,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 15,
+        "stars_per_day": 15.0
       },
       {
         "full_name": "harvard-edge/cs249r_book",
         "url": "https://github.com/harvard-edge/cs249r_book",
-        "stars": 30664,
-        "forks": 3713,
+        "stars": 30708,
+        "forks": 3720,
         "language": "Python",
         "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I\u2013IV) \u2022 Harvard CS249r | https://mlsysbook.ai",
-        "pushed_at": "2026-12-27T05:25:40Z",
+        "pushed_at": "2026-12-28T09:50:51Z",
         "topics": [
           "agentic-ai",
           "ai-agents",
@@ -494,14 +494,14 @@
           "courseware"
         ],
         "rank": 5,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 44,
+        "stars_per_day": 44.0
       },
       {
         "full_name": "earthtojake/text-to-cad",
         "url": "https://github.com/earthtojake/text-to-cad",
-        "stars": 29442,
-        "forks": 2825,
+        "stars": 29471,
+        "forks": 2830,
         "language": "Python",
         "description": "Design physical products with AI",
         "pushed_at": "2026-12-24T07:17:13Z",
@@ -514,13 +514,13 @@
           "step"
         ],
         "rank": 6,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 29,
+        "stars_per_day": 29.0
       },
       {
         "full_name": "huggingface/datasets",
         "url": "https://github.com/huggingface/datasets",
-        "stars": 22301,
+        "stars": 22303,
         "forks": 3773,
         "language": "Python",
         "description": "\ud83e\udd17 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
@@ -534,13 +534,13 @@
           "computer-vision"
         ],
         "rank": 7,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "Robbyant/lingbot-map",
         "url": "https://github.com/Robbyant/lingbot-map",
-        "stars": 19740,
+        "stars": 19741,
         "forks": 2007,
         "language": "Python",
         "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
@@ -554,14 +554,14 @@
           "slam"
         ],
         "rank": 8,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "google-deepmind/mujoco",
         "url": "https://github.com/google-deepmind/mujoco",
-        "stars": 19330,
-        "forks": 2306,
+        "stars": 19346,
+        "forks": 2310,
         "language": "C++",
         "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
         "pushed_at": "2026-12-23T21:22:57Z",
@@ -571,17 +571,17 @@
           "robotics"
         ],
         "rank": 9,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 16,
+        "stars_per_day": 16.0
       },
       {
         "full_name": "questdb/questdb",
         "url": "https://github.com/questdb/questdb",
-        "stars": 17621,
+        "stars": 17625,
         "forks": 1726,
         "language": "Java",
         "description": "QuestDB is a high performance, open-source, time-series database",
-        "pushed_at": "2026-12-27T22:03:09Z",
+        "pushed_at": "2026-12-28T11:22:50Z",
         "topics": [
           "apache-arrow",
           "capital-markets",
@@ -591,14 +591,14 @@
           "low-latency"
         ],
         "rank": 10,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "TianxingChen/Embodied-AI-Guide",
         "url": "https://github.com/TianxingChen/Embodied-AI-Guide",
-        "stars": 17326,
-        "forks": 1111,
+        "stars": 17334,
+        "forks": 1110,
         "language": "\u2014",
         "description": "[Lumina\u5177\u8eab\u667a\u80fd\u793e\u533a] \u5177\u8eab\u667a\u80fd\u6280\u672f\u6307\u5357 Embodied-AI-Guide",
         "pushed_at": "2026-11-17T19:28:33Z",
@@ -611,14 +611,14 @@
           "robotics"
         ],
         "rank": 11,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 8,
+        "stars_per_day": 8.0
       },
       {
         "full_name": "ArduPilot/ardupilot",
         "url": "https://github.com/ArduPilot/ardupilot",
-        "stars": 16677,
-        "forks": 22074,
+        "stars": 16684,
+        "forks": 22078,
         "language": "C++",
         "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
         "pushed_at": "2026-12-27T21:47:01Z",
@@ -631,14 +631,14 @@
           "autopilot"
         ],
         "rank": 12,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 7,
+        "stars_per_day": 7.0
       },
       {
         "full_name": "zauberzeug/nicegui",
         "url": "https://github.com/zauberzeug/nicegui",
-        "stars": 16429,
-        "forks": 1022,
+        "stars": 16431,
+        "forks": 1023,
         "language": "Python",
         "description": "Create web-based user interfaces with Python. The nice way.",
         "pushed_at": "2026-12-27T12:14:33Z",
@@ -651,13 +651,13 @@
           "python"
         ],
         "rank": 13,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "bulletphysics/bullet3",
         "url": "https://github.com/bulletphysics/bullet3",
-        "stars": 15026,
+        "stars": 15030,
         "forks": 3139,
         "language": "C++",
         "description": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
@@ -671,14 +671,14 @@
           "robotics"
         ],
         "rank": 14,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "DLR-RM/stable-baselines3",
         "url": "https://github.com/DLR-RM/stable-baselines3",
-        "stars": 14163,
-        "forks": 2192,
+        "stars": 14166,
+        "forks": 2194,
         "language": "Python",
         "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms.",
         "pushed_at": "2026-12-11T16:00:13Z",
@@ -691,17 +691,17 @@
           "python"
         ],
         "rank": 15,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 3,
+        "stars_per_day": 3.0
       },
       {
         "full_name": "makerspet/oomwoo",
         "url": "https://github.com/makerspet/oomwoo",
-        "stars": 13485,
-        "forks": 844,
+        "stars": 13498,
+        "forks": 845,
         "language": "Python",
         "description": "Open-source vacuum robot cleaner",
-        "pushed_at": "2026-12-27T21:57:19Z",
+        "pushed_at": "2026-12-28T06:43:55Z",
         "topics": [
           "3d-printing",
           "arduino",
@@ -711,8 +711,8 @@
           "esp32-arduino"
         ],
         "rank": 16,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 13,
+        "stars_per_day": 13.0
       },
       {
         "full_name": "rwaldron/johnny-five",
@@ -731,17 +731,17 @@
           "chip"
         ],
         "rank": 17,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "PX4/PX4-Autopilot",
         "url": "https://github.com/PX4/PX4-Autopilot",
-        "stars": 13348,
-        "forks": 16447,
+        "stars": 13352,
+        "forks": 16450,
         "language": "C++",
         "description": "PX4 Autopilot Software",
-        "pushed_at": "2026-12-27T21:55:50Z",
+        "pushed_at": "2026-12-28T10:23:06Z",
         "topics": [
           "autonomous",
           "autopilot",
@@ -751,13 +751,13 @@
           "dronecode"
         ],
         "rank": 18,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "kornia/kornia",
         "url": "https://github.com/kornia/kornia",
-        "stars": 12585,
+        "stars": 12588,
         "forks": 1640,
         "language": "Python",
         "description": "\ud83d\udc0d Geometric Computer Vision Library for Spatial AI",
@@ -771,13 +771,13 @@
           "machine-learning"
         ],
         "rank": 19,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 3,
+        "stars_per_day": 3.0
       },
       {
         "full_name": "autowarefoundation/autoware",
         "url": "https://github.com/autowarefoundation/autoware",
-        "stars": 12359,
+        "stars": 12360,
         "forks": 3755,
         "language": "Dockerfile",
         "description": "Autoware - the world's leading open-source software project for autonomous driving",
@@ -790,16 +790,16 @@
           "ros2"
         ],
         "rank": 20,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       }
     ],
     "foc-embedded": [
       {
         "full_name": "lvgl/lvgl",
         "url": "https://github.com/lvgl/lvgl",
-        "stars": 25494,
-        "forks": 4521,
+        "stars": 25498,
+        "forks": 4522,
         "language": "C",
         "description": "A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVML (LVGL XML) using the LVGL Pro Editor and CLI, with AI integration, Figma import",
         "pushed_at": "2026-12-24T13:46:40Z",
@@ -812,17 +812,17 @@
           "esp32"
         ],
         "rank": 1,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "tinygo-org/tinygo",
         "url": "https://github.com/tinygo-org/tinygo",
-        "stars": 18283,
+        "stars": 18287,
         "forks": 1176,
         "language": "Go",
         "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
-        "pushed_at": "2026-12-27T17:47:14Z",
+        "pushed_at": "2026-12-28T11:34:17Z",
         "topics": [
           "adafruit",
           "arduino",
@@ -832,13 +832,13 @@
           "gpio"
         ],
         "rank": 2,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "flipperdevices/flipperzero-firmware",
         "url": "https://github.com/flipperdevices/flipperzero-firmware",
-        "stars": 17272,
+        "stars": 17281,
         "forks": 3607,
         "language": "C",
         "description": "Flipper Zero firmware source code",
@@ -852,14 +852,14 @@
           "infrared"
         ],
         "rank": 3,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 9,
+        "stars_per_day": 9.0
       },
       {
         "full_name": "nhivp/Awesome-Embedded",
         "url": "https://github.com/nhivp/Awesome-Embedded",
-        "stars": 9468,
-        "forks": 1296,
+        "stars": 9469,
+        "forks": 1297,
         "language": "\u2014",
         "description": "A curated list of awesome embedded programming.",
         "pushed_at": "2026-12-19T02:50:04Z",
@@ -872,17 +872,17 @@
           "embedded"
         ],
         "rank": 4,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "meshtastic/firmware",
         "url": "https://github.com/meshtastic/firmware",
-        "stars": 8793,
-        "forks": 3053,
+        "stars": 8797,
+        "forks": 3054,
         "language": "C++",
         "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
-        "pushed_at": "2026-12-27T23:07:08Z",
+        "pushed_at": "2026-12-28T08:56:28Z",
         "topics": [
           "esp32",
           "gps",
@@ -892,8 +892,8 @@
           "mesh"
         ],
         "rank": 5,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "warmcat/libwebsockets",
@@ -912,13 +912,13 @@
           "http2"
         ],
         "rank": 6,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "stlink-org/stlink",
         "url": "https://github.com/stlink-org/stlink",
-        "stars": 5279,
+        "stars": 5280,
         "forks": 1339,
         "language": "C",
         "description": "Open source STM32 MCU programming toolset",
@@ -932,14 +932,14 @@
           "gdb"
         ],
         "rank": 7,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "cpq/bare-metal-programming-guide",
         "url": "https://github.com/cpq/bare-metal-programming-guide",
-        "stars": 5140,
-        "forks": 469,
+        "stars": 5141,
+        "forks": 470,
         "language": "C",
         "description": "A bare metal programming guide (ARM microcontrollers)",
         "pushed_at": "2026-12-26T14:26:31Z",
@@ -952,13 +952,13 @@
           "ethernet"
         ],
         "rank": 8,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "Bodmer/TFT_eSPI",
         "url": "https://github.com/Bodmer/TFT_eSPI",
-        "stars": 5019,
+        "stars": 5021,
         "forks": 1432,
         "language": "C",
         "description": "Arduino and PlatformIO IDE compatible TFT library optimised for the Raspberry Pi Pico (RP2040), STM32, ESP8266 and ESP32 that supports different driver chips",
@@ -972,13 +972,13 @@
           "rp2040"
         ],
         "rank": 9,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "xiaowenxia/embedded-notes",
         "url": "https://github.com/xiaowenxia/embedded-notes",
-        "stars": 4430,
+        "stars": 4431,
         "forks": 594,
         "language": "\u2014",
         "description": "\u5d4c\u5165\u5f0flinux\u8f6f\u4ef6\u5f00\u53d1\u3001\u5d4c\u5165\u5f0flinux\u9a71\u52a8\u5f00\u53d1\u3001c\u8bed\u8a00\u3001\u5355\u7247\u673a\u5f00\u53d1\u3001IOT\u5f00\u53d1\u7b49\u9762\u8bd5\u8981\u70b9\u8bb0\u5f55",
@@ -992,8 +992,8 @@
           "iot"
         ],
         "rank": 10,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "libopencm3/libopencm3",
@@ -1012,14 +1012,14 @@
           "microchip-sam"
         ],
         "rank": 11,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "InfiniTimeOrg/InfiniTime",
         "url": "https://github.com/InfiniTimeOrg/InfiniTime",
-        "stars": 3476,
-        "forks": 1160,
+        "stars": 3477,
+        "forks": 1162,
         "language": "C",
         "description": "Firmware for Pinetime smartwatch written in C++ and based on FreeRTOS",
         "pushed_at": "2026-11-24T23:59:44Z",
@@ -1032,13 +1032,13 @@
           "hacktoberfest"
         ],
         "rank": 12,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "zlgopen/awtk",
         "url": "https://github.com/zlgopen/awtk",
-        "stars": 3337,
+        "stars": 3338,
         "forks": 789,
         "language": "C",
         "description": "AWTK = Toolkit AnyWhere(a cross-platform embedded GUI)",
@@ -1052,8 +1052,8 @@
           "rt-thread"
         ],
         "rank": 13,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "qmk/qmk_toolbox",
@@ -1062,7 +1062,7 @@
         "forks": 567,
         "language": "C#",
         "description": "A Toolbox companion for QMK Firmware",
-        "pushed_at": "2026-12-27T23:34:51Z",
+        "pushed_at": "2026-12-28T01:54:54Z",
         "topics": [
           "atmel",
           "avr",
@@ -1072,13 +1072,13 @@
           "qmk"
         ],
         "rank": 14,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "but0n/Avem",
         "url": "https://github.com/but0n/Avem",
-        "stars": 2960,
+        "stars": 2961,
         "forks": 584,
         "language": "C",
         "description": "\ud83d\ude81 \u8f7b\u91cf\u7ea7\u65e0\u4eba\u673a\u98de\u63a7-[Drone]-[STM32]-[PID]-[BLDC]",
@@ -1092,17 +1092,17 @@
           "imu"
         ],
         "rank": 15,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "earlephilhower/arduino-pico",
         "url": "https://github.com/earlephilhower/arduino-pico",
-        "stars": 2918,
-        "forks": 593,
+        "stars": 2920,
+        "forks": 594,
         "language": "C",
         "description": "Raspberry Pi Pico Arduino core, for all RP2040 and RP2350 boards",
-        "pushed_at": "2026-12-22T20:24:43Z",
+        "pushed_at": "2026-12-28T00:07:58Z",
         "topics": [
           "a2dp",
           "arduino",
@@ -1112,8 +1112,8 @@
           "freertos"
         ],
         "rank": 16,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "gioblu/PJON",
@@ -1132,13 +1132,13 @@
           "iot"
         ],
         "rank": 17,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "cesanta/mongoose-os",
         "url": "https://github.com/cesanta/mongoose-os",
-        "stars": 2671,
+        "stars": 2672,
         "forks": 435,
         "language": "C",
         "description": "Mongoose OS - an IoT Firmware Development Framework. Supported microcontrollers: ESP32, ESP8266, CC3220, CC3200, STM32F4, STM32L4, STM32F7. Amazon AWS IoT, Microsoft Azure, Google",
@@ -1152,14 +1152,14 @@
           "firmware"
         ],
         "rank": 18,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "No-Chicken/OV-Watch",
         "url": "https://github.com/No-Chicken/OV-Watch",
-        "stars": 2654,
-        "forks": 366,
+        "stars": 2655,
+        "forks": 367,
         "language": "C",
         "description": "A powerful Smart Watch based on STM32, FreeRTOS, LVGL.",
         "pushed_at": "2026-05-26T10:27:13Z",
@@ -1170,8 +1170,8 @@
           "stm32"
         ],
         "rank": 19,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "iliasam/OpenSimpleLidar",
@@ -1190,15 +1190,15 @@
           "triangulation"
         ],
         "rank": 20,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       }
     ],
     "eda-pcb": [
       {
         "full_name": "kitspace/awesome-electronics",
         "url": "https://github.com/kitspace/awesome-electronics",
-        "stars": 8520,
+        "stars": 8522,
         "forks": 576,
         "language": "\u2014",
         "description": "A curated list of awesome resources for Electronic Engineers and hobbyists",
@@ -1212,14 +1212,14 @@
           "hardware"
         ],
         "rank": 1,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "BruceDevices/firmware",
         "url": "https://github.com/BruceDevices/firmware",
-        "stars": 7839,
-        "forks": 2749,
+        "stars": 7844,
+        "forks": 2752,
         "language": "C++",
         "description": "Predatory ESP32 Firmware",
         "pushed_at": "2026-12-24T08:38:34Z",
@@ -1232,14 +1232,14 @@
           "flipperzero"
         ],
         "rank": 2,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 5,
+        "stars_per_day": 5.0
       },
       {
         "full_name": "openscopeproject/InteractiveHtmlBom",
         "url": "https://github.com/openscopeproject/InteractiveHtmlBom",
-        "stars": 4748,
-        "forks": 609,
+        "stars": 4754,
+        "forks": 610,
         "language": "Python",
         "description": "Interactive HTML BOM generation plugin for KiCad, EasyEDA, Eagle, Fusion360 and Allegro PCB designer",
         "pushed_at": "2026-12-27T12:30:20Z",
@@ -1251,13 +1251,13 @@
           "pcbnew"
         ],
         "rank": 3,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 6,
+        "stars_per_day": 6.0
       },
       {
         "full_name": "scottbez1/splitflap",
         "url": "https://github.com/scottbez1/splitflap",
-        "stars": 4279,
+        "stars": 4280,
         "forks": 353,
         "language": "JavaScript",
         "description": "DIY split-flap display",
@@ -1271,17 +1271,17 @@
           "split-flap"
         ],
         "rank": 4,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "mixelpixx/KiCAD-MCP-Server",
         "url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
-        "stars": 4169,
-        "forks": 546,
+        "stars": 4178,
+        "forks": 547,
         "language": "Python",
         "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
-        "pushed_at": "2026-12-27T20:52:04Z",
+        "pushed_at": "2026-12-28T01:47:28Z",
         "topics": [
           "ai",
           "claude",
@@ -1291,8 +1291,8 @@
           "kicad"
         ],
         "rank": 5,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 9,
+        "stars_per_day": 9.0
       },
       {
         "full_name": "help-14/mechanical-keyboard",
@@ -1311,17 +1311,17 @@
           "mechanical-keyboard"
         ],
         "rank": 6,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "KiCad/kicad-source-mirror",
         "url": "https://github.com/KiCad/kicad-source-mirror",
-        "stars": 3366,
-        "forks": 841,
+        "stars": 3369,
+        "forks": 844,
         "language": "C++",
         "description": "This is an active mirror of the KiCad development branch, which is hosted at GitLab (updated every time something is pushed). Pull requests on GitHub are not accepted or watched.",
-        "pushed_at": "2026-12-27T23:17:42Z",
+        "pushed_at": "2026-12-28T10:38:08Z",
         "topics": [
           "cad",
           "eda",
@@ -1331,8 +1331,8 @@
           "linux"
         ],
         "rank": 7,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 3,
+        "stars_per_day": 3.0
       },
       {
         "full_name": "Keycapsss/awesome-mechanical-keyboard",
@@ -1351,8 +1351,8 @@
           "keyboard"
         ],
         "rank": 8,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "tscircuit/tscircuit",
@@ -1371,14 +1371,14 @@
           "kicad"
         ],
         "rank": 9,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "LibrePCB/LibrePCB",
         "url": "https://github.com/LibrePCB/LibrePCB",
-        "stars": 3095,
-        "forks": 356,
+        "stars": 3096,
+        "forks": 357,
         "language": "C++",
         "description": "A powerful, innovative and intuitive EDA suite for everyone!",
         "pushed_at": "2026-12-27T12:55:19Z",
@@ -1391,13 +1391,13 @@
           "macos"
         ],
         "rank": 10,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "but0n/Avem",
         "url": "https://github.com/but0n/Avem",
-        "stars": 2960,
+        "stars": 2961,
         "forks": 584,
         "language": "C",
         "description": "\ud83d\ude81 \u8f7b\u91cf\u7ea7\u65e0\u4eba\u673a\u98de\u63a7-[Drone]-[STM32]-[PID]-[BLDC]",
@@ -1411,8 +1411,8 @@
           "imu"
         ],
         "rank": 11,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "issus/altium-library",
@@ -1431,14 +1431,14 @@
           "electronics"
         ],
         "rank": 12,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "freerouting/freerouting",
         "url": "https://github.com/freerouting/freerouting",
-        "stars": 2435,
-        "forks": 387,
+        "stars": 2436,
+        "forks": 388,
         "language": "Java",
         "description": "Advanced PCB auto-router",
         "pushed_at": "2026-12-27T14:27:35Z",
@@ -1451,14 +1451,14 @@
           "dsn"
         ],
         "rank": 13,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "RemiFM/USB-LiDAR-VL53L9",
         "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-        "stars": 2380,
-        "forks": 189,
+        "stars": 2383,
+        "forks": 190,
         "language": "C",
         "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
         "pushed_at": "2026-12-26T15:20:44Z",
@@ -1469,8 +1469,8 @@
           "vl53l9cx"
         ],
         "rank": 14,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 3,
+        "stars_per_day": 3.0
       },
       {
         "full_name": "Bouni/kicad-jlcpcb-tools",
@@ -1489,13 +1489,13 @@
           "jlcpcb-assembly-service"
         ],
         "rank": 15,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "aklofas/kicad-happy",
         "url": "https://github.com/aklofas/kicad-happy",
-        "stars": 2178,
+        "stars": 2186,
         "forks": 196,
         "language": "Python",
         "description": "KiCad design review for AI agents: schematics, PCB layouts, Gerbers, EMC, SPICE, parts sourcing and fab prep.",
@@ -1509,13 +1509,13 @@
           "digikey"
         ],
         "rank": 16,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 8,
+        "stars_per_day": 8.0
       },
       {
         "full_name": "GEIGEIGEIST/TOTEM",
         "url": "https://github.com/GEIGEIGEIST/TOTEM",
-        "stars": 2108,
+        "stars": 2109,
         "forks": 292,
         "language": "C",
         "description": "TOTEM is a 38 keys column-staggered split keyboard. It meant to be used with a SEEED XIAO BLE or RP2040",
@@ -1528,13 +1528,13 @@
           "zmk-shield"
         ],
         "rank": 17,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "yaqwsx/KiKit",
         "url": "https://github.com/yaqwsx/KiKit",
-        "stars": 2095,
+        "stars": 2097,
         "forks": 268,
         "language": "Python",
         "description": "Automation tools for KiCAD",
@@ -1546,8 +1546,8 @@
           "pcb"
         ],
         "rank": 18,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "mattdibi/redox-keyboard",
@@ -1566,17 +1566,17 @@
           "pcb"
         ],
         "rank": 19,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "stack-chan/stack-chan",
         "url": "https://github.com/stack-chan/stack-chan",
-        "stars": 1980,
-        "forks": 270,
+        "stars": 1981,
+        "forks": 271,
         "language": "TypeScript",
         "description": "A JavaScript-driven M5Stack-embedded super-kawaii robot.",
-        "pushed_at": "2026-12-27T18:11:43Z",
+        "pushed_at": "2026-12-28T07:20:27Z",
         "topics": [
           "chatgpt",
           "esp32",
@@ -1586,16 +1586,16 @@
           "kawaii"
         ],
         "rank": 20,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       }
     ],
     "cad-as-code": [
       {
         "full_name": "openscad/openscad",
         "url": "https://github.com/openscad/openscad",
-        "stars": 11032,
-        "forks": 1813,
+        "stars": 11039,
+        "forks": 1817,
         "language": "C++",
         "description": "OpenSCAD - The Programmers Solid 3D CAD Modeller",
         "pushed_at": "2026-12-27T19:38:35Z",
@@ -1608,13 +1608,13 @@
           "c-plus-plus-17"
         ],
         "rank": 1,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 7,
+        "stars_per_day": 7.0
       },
       {
         "full_name": "CadQuery/cadquery",
         "url": "https://github.com/CadQuery/cadquery",
-        "stars": 6479,
+        "stars": 6487,
         "forks": 624,
         "language": "Python",
         "description": "A python parametric CAD scripting framework based on OCCT",
@@ -1628,14 +1628,14 @@
           "modeling"
         ],
         "rank": 2,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 8,
+        "stars_per_day": 8.0
       },
       {
         "full_name": "Adam-CAD/CADAM",
         "url": "https://github.com/Adam-CAD/CADAM",
-        "stars": 5551,
-        "forks": 683,
+        "stars": 5558,
+        "forks": 685,
         "language": "TypeScript",
         "description": "CADAM is the open source text-to-CAD web application",
         "pushed_at": "2026-12-22T20:19:38Z",
@@ -1648,13 +1648,13 @@
           "mechnical-engineering"
         ],
         "rank": 3,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 7,
+        "stars_per_day": 7.0
       },
       {
         "full_name": "scottbez1/splitflap",
         "url": "https://github.com/scottbez1/splitflap",
-        "stars": 4279,
+        "stars": 4280,
         "forks": 353,
         "language": "JavaScript",
         "description": "DIY split-flap display",
@@ -1668,8 +1668,8 @@
           "split-flap"
         ],
         "rank": 4,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "cncjs/cncjs",
@@ -1688,8 +1688,8 @@
           "grbl"
         ],
         "rank": 5,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "BelfrySCAD/BOSL2",
@@ -1706,17 +1706,17 @@
           "scad"
         ],
         "rank": 6,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "winder/Universal-G-Code-Sender",
         "url": "https://github.com/winder/Universal-G-Code-Sender",
-        "stars": 2317,
+        "stars": 2319,
         "forks": 831,
         "language": "Java",
         "description": "A cross-platform G-Code sender for GRBL, Smoothieware, TinyG and G2core.",
-        "pushed_at": "2026-12-25T07:16:23Z",
+        "pushed_at": "2026-12-28T09:11:57Z",
         "topics": [
           "cnc",
           "g2core",
@@ -1726,8 +1726,8 @@
           "gcode-sender"
         ],
         "rank": 7,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "luc-github/ESP3D",
@@ -1746,8 +1746,8 @@
           "esp8285"
         ],
         "rank": 8,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "bdring/Grbl_Esp32",
@@ -1764,13 +1764,13 @@
           "stepper-motor"
         ],
         "rank": 9,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "Denvi/Candle",
         "url": "https://github.com/Denvi/Candle",
-        "stars": 1737,
+        "stars": 1738,
         "forks": 624,
         "language": "C++",
         "description": "GRBL controller application with G-Code visualizer written in Qt.",
@@ -1784,8 +1784,8 @@
           "linux"
         ],
         "rank": 10,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "nophead/NopSCADlib",
@@ -1800,14 +1800,14 @@
           "openscad"
         ],
         "rank": 11,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "arkypita/LaserGRBL",
         "url": "https://github.com/arkypita/LaserGRBL",
         "stars": 1690,
-        "forks": 636,
+        "forks": 637,
         "language": "C#",
         "description": "Laser optimized GUI for GRBL",
         "pushed_at": "2025-05-29T16:00:01Z",
@@ -1818,8 +1818,8 @@
           "laser"
         ],
         "rank": 12,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "Haskell-Things/ImplicitCAD",
@@ -1837,8 +1837,8 @@
           "sdfs"
         ],
         "rank": 13,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "jazwa/rackstack",
@@ -1854,8 +1854,8 @@
           "openscad"
         ],
         "rank": 14,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "CadQuery/CQ-editor",
@@ -1874,8 +1874,8 @@
           "ocp"
         ],
         "rank": 15,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "JustinSDK/dotSCAD",
@@ -1894,8 +1894,8 @@
           "lsystem"
         ],
         "rank": 16,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "svenhb/GRBL-Plotter",
@@ -1914,8 +1914,8 @@
           "gcode-generation"
         ],
         "rank": 17,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "luc-github/ESP3D-WEBUI",
@@ -1934,8 +1934,8 @@
           "smoothieware"
         ],
         "rank": 18,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "riskable/void_switch",
@@ -1953,8 +1953,8 @@
           "switches"
         ],
         "rank": 19,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "LaserWeb/LaserWeb4",
@@ -1973,15 +1973,15 @@
           "laser"
         ],
         "rank": 20,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       }
     ],
     "edge-ai-llm": [
       {
         "full_name": "mozilla-ai/llamafile",
         "url": "https://github.com/mozilla-ai/llamafile",
-        "stars": 26992,
+        "stars": 26997,
         "forks": 1688,
         "language": "C++",
         "description": "Distribute and run LLMs with a single file.",
@@ -1995,14 +1995,14 @@
           "local-llm"
         ],
         "rank": 1,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 5,
+        "stars_per_day": 5.0
       },
       {
         "full_name": "nats-io/nats-server",
         "url": "https://github.com/nats-io/nats-server",
-        "stars": 21451,
-        "forks": 2155,
+        "stars": 21457,
+        "forks": 2156,
         "language": "Go",
         "description": "High-Performance server for NATS.io, the cloud and edge native messaging system.",
         "pushed_at": "2026-12-24T11:29:25Z",
@@ -2015,14 +2015,14 @@
           "edge"
         ],
         "rank": 2,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 6,
+        "stars_per_day": 6.0
       },
       {
         "full_name": "cactus-compute/cactus",
         "url": "https://github.com/cactus-compute/cactus",
-        "stars": 15663,
-        "forks": 1158,
+        "stars": 15693,
+        "forks": 1162,
         "language": "Python",
         "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
         "pushed_at": "2026-12-23T17:06:57Z",
@@ -2035,17 +2035,17 @@
           "on-device-ai"
         ],
         "rank": 3,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 30,
+        "stars_per_day": 30.0
       },
       {
         "full_name": "altic-dev/FluidVoice",
         "url": "https://github.com/altic-dev/FluidVoice",
-        "stars": 13849,
+        "stars": 13862,
         "forks": 1074,
         "language": "Swift",
         "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative",
-        "pushed_at": "2026-12-27T22:21:56Z",
+        "pushed_at": "2026-12-28T00:34:02Z",
         "topics": [
           "ai",
           "dictation",
@@ -2055,8 +2055,8 @@
           "swift"
         ],
         "rank": 4,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 13,
+        "stars_per_day": 13.0
       },
       {
         "full_name": "supertone-oss-archive/supertonic",
@@ -2075,13 +2075,13 @@
           "java"
         ],
         "rank": 5,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "CVHub520/X-AnyLabeling",
         "url": "https://github.com/CVHub520/X-AnyLabeling",
-        "stars": 11224,
+        "stars": 11226,
         "forks": 1246,
         "language": "Python",
         "description": "X-AnyLabeling: A lightweight, efficient, and unified cross-platform desktop application for annotating text, image, video, point cloud and multimodal data, combining versatile buil",
@@ -2095,14 +2095,14 @@
           "image-classification"
         ],
         "rank": 6,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "snakers4/silero-vad",
         "url": "https://github.com/snakers4/silero-vad",
-        "stars": 11009,
-        "forks": 947,
+        "stars": 11015,
+        "forks": 949,
         "language": "Python",
         "description": "Silero VAD: pre-trained enterprise-grade Voice Activity Detector",
         "pushed_at": "2026-11-26T15:44:16Z",
@@ -2115,8 +2115,8 @@
           "speech-processing"
         ],
         "rank": 7,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 6,
+        "stars_per_day": 6.0
       },
       {
         "full_name": "getumbrel/llama-gpt",
@@ -2135,14 +2135,14 @@
           "gpt-4"
         ],
         "rank": 8,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "niedev/RTranslator",
         "url": "https://github.com/niedev/RTranslator",
-        "stars": 10870,
-        "forks": 987,
+        "stars": 10873,
+        "forks": 989,
         "language": "Java",
         "description": "Open source real-time translation app for Android that runs locally",
         "pushed_at": "2026-12-25T21:58:31Z",
@@ -2155,8 +2155,8 @@
           "offline"
         ],
         "rank": 9,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 3,
+        "stars_per_day": 3.0
       },
       {
         "full_name": "ultralytics/yolov3",
@@ -2175,14 +2175,14 @@
           "model-export"
         ],
         "rank": 10,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "Edge0-AI/Edge0",
         "url": "https://github.com/Edge0-AI/Edge0",
-        "stars": 10265,
-        "forks": 1257,
+        "stars": 10281,
+        "forks": 1260,
         "language": "C++",
         "description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
         "pushed_at": "2026-12-24T10:48:57Z",
@@ -2192,17 +2192,17 @@
           "on-device-ai"
         ],
         "rank": 11,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 16,
+        "stars_per_day": 16.0
       },
       {
         "full_name": "QwenAudio/SenseVoice",
         "url": "https://github.com/QwenAudio/SenseVoice",
-        "stars": 10010,
-        "forks": 878,
+        "stars": 10016,
+        "forks": 879,
         "language": "C",
         "description": "Open-source SenseVoiceSmall model for Mandarin, Cantonese, English, Japanese, and Korean ASR, language ID, emotion recognition, and audio event detection.",
-        "pushed_at": "2026-12-27T23:00:45Z",
+        "pushed_at": "2026-12-28T09:27:41Z",
         "topics": [
           "asr",
           "audio-analysis",
@@ -2212,17 +2212,17 @@
           "emotion-detection"
         ],
         "rank": 12,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 6,
+        "stars_per_day": 6.0
       },
       {
         "full_name": "xorbitsai/inference",
         "url": "https://github.com/xorbitsai/inference",
         "stars": 9753,
-        "forks": 959,
+        "forks": 960,
         "language": "Python",
         "description": "Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware,",
-        "pushed_at": "2026-12-27T14:37:54Z",
+        "pushed_at": "2026-12-28T10:37:14Z",
         "topics": [
           "artificial-intelligence",
           "diffusers",
@@ -2232,17 +2232,17 @@
           "inference"
         ],
         "rank": 13,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       },
       {
         "full_name": "RapidAI/RapidOCR",
         "url": "https://github.com/RapidAI/RapidOCR",
-        "stars": 8936,
-        "forks": 814,
+        "stars": 8940,
+        "forks": 816,
         "language": "Python",
         "description": "\ud83d\udcc4 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
-        "pushed_at": "2026-12-27T03:28:59Z",
+        "pushed_at": "2026-12-28T03:55:55Z",
         "topics": [
           "chineseocr",
           "crnn",
@@ -2252,17 +2252,17 @@
           "ocr"
         ],
         "rank": 14,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 4,
+        "stars_per_day": 4.0
       },
       {
         "full_name": "ACE-Music/ACE-Music-V1-Flash",
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-        "stars": 8365,
-        "forks": 447,
+        "stars": 8447,
+        "forks": 454,
         "language": "JavaScript",
         "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-        "pushed_at": "2026-12-27T15:47:11Z",
+        "pushed_at": "2026-12-28T11:04:23Z",
         "topics": [
           "llama-cpp",
           "local-ai",
@@ -2272,13 +2272,13 @@
           "song-generation"
         ],
         "rank": 15,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 82,
+        "stars_per_day": 82.0
       },
       {
         "full_name": "Osmantic/ODS",
         "url": "https://github.com/Osmantic/ODS",
-        "stars": 8334,
+        "stars": 8335,
         "forks": 1181,
         "language": "Python",
         "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
@@ -2292,30 +2292,30 @@
           "llm"
         ],
         "rank": 16,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 1,
+        "stars_per_day": 1.0
       },
       {
         "full_name": "google-ai-edge/LiteRT-LM",
         "url": "https://github.com/google-ai-edge/LiteRT-LM",
-        "stars": 7288,
-        "forks": 856,
+        "stars": 7291,
+        "forks": 855,
         "language": "C++",
         "description": "LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.",
-        "pushed_at": "2026-12-27T06:54:46Z",
+        "pushed_at": "2026-12-28T05:17:07Z",
         "topics": [
           "edge-ai",
           "on-device-ai",
           "on-device-llm"
         ],
         "rank": 17,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 3,
+        "stars_per_day": 3.0
       },
       {
         "full_name": "ARahim3/DigUp",
         "url": "https://github.com/ARahim3/DigUp",
-        "stars": 7202,
+        "stars": 7205,
         "forks": 562,
         "language": "Swift",
         "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2",
@@ -2329,17 +2329,17 @@
           "local-first"
         ],
         "rank": 18,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 3,
+        "stars_per_day": 3.0
       },
       {
         "full_name": "lemonade-sdk/lemonade",
         "url": "https://github.com/lemonade-sdk/lemonade",
-        "stars": 6533,
+        "stars": 6535,
         "forks": 616,
         "language": "C++",
         "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
-        "pushed_at": "2026-12-27T19:12:55Z",
+        "pushed_at": "2026-12-28T07:22:08Z",
         "topics": [
           "ai",
           "amd",
@@ -2349,8 +2349,8 @@
           "llm"
         ],
         "rank": 19,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 2,
+        "stars_per_day": 2.0
       },
       {
         "full_name": "cactus-compute/jacobi",
@@ -2369,8 +2369,8 @@
           "framework"
         ],
         "rank": 20,
-        "delta_stars": null,
-        "stars_per_day": null
+        "delta_stars": 0,
+        "stars_per_day": 0.0
       }
     ]
   }
